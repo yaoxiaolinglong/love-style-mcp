@@ -1,0 +1,19 @@
+{
+  "name": "love-style-mcp",
+  "version": "1.0.0",
+  "description": "恋爱风格测试 MCP Server — 你的恋爱人格是哪一型？24道糖分超标的趣味题目，测出你的恋爱模式",
+  "type": "module",
+  "bin": "./dist/index.js",
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["mcp", "love-style", "personality", "relationship", "fun"],
+  "license": "MIT",
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.0.4" },
+  "devDependencies": { "@types/node": "^22.10.2", "tsx": "^4.0.0", "typescript": "^5.7.2" },
+  "engines": { "node": ">=18.0.0" }
+}
